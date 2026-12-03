@@ -166,7 +166,16 @@ export default function Home() {
               systems.
             </p>
             <p>
-              Out of my day job, I like creating random projects that sound good in my head.
+              Outside of work I build{" "}
+              <a
+                href="/projects/sweprep"
+                className="text-blue-600 hover:text-blue-700 underline transition-colors duration-200"
+              >
+                SWEPrep
+              </a>
+              , an AI-powered interview preparation tool for software engineers. It is where I get
+              to work through problems end to end on my own time: the system design whiteboard
+              and its AI reviewer, the sandboxed code execution, and everything in between.
             </p>
             <p>
               When I'm not working, I like going on bike rides, watching animes, reading mangas, and just hanging out with my family.
@@ -237,45 +246,73 @@ export default function Home() {
         <div ref={projectsReveal.ref as any} className={`max-w-5xl mx-auto transition-all duration-700 delay-300 ${projectsReveal.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
           <h2 className="text-2xl font-bold mb-8 text-center">Projects</h2>
           <div className="grid md:grid-cols-1 gap-6">
-            <a
-              href="/projects/bughunt-ai"
-              className="block bg-white rounded-lg border border-gray-200 p-6 transition-all duration-300 hover:shadow-xl hover:shadow-gray-200/50 hover:-translate-y-2 hover:border-gray-300 group !cursor-pointer"
+            {/* Featured project: SWEPrep. All links are plain <a> tags so they are present in the server-rendered HTML. */}
+            <article
+              id="sweprep"
+              className="bg-white rounded-lg border border-gray-200 p-6 transition-all duration-300 hover:shadow-xl hover:shadow-gray-200/50 hover:-translate-y-2 hover:border-gray-300"
             >
-              <div className="flex items-center mb-2">
-                <h3 className="text-lg font-semibold text-blue-600 group-hover:text-blue-700 transition-colors duration-300">
-                  BugHunt AI
-                </h3>
-                <span
-                  onClick={(e) => {
-                    e.stopPropagation();
-                    window.open("https://github.com/ojha-me/bug-hunt-ai", "_blank");
-                  }}
-                  className="ml-8 text-sm text-blue-600 hover:text-blue-700 underline cursor-pointer transition-colors duration-200 hover:scale-110"
-                >
-                  github
-    </span> 
-              </div>
-              <p className="text-gray-700 text-sm mb-3">
-                An interactive AI-powered learning platform transforming coding
-                education through hands-on bug hunting and structured learning
-                paths.
+              <p className="text-xs font-medium uppercase tracking-wide text-gray-500 mb-2">
+                Featured project
               </p>
-              <div className="flex flex-wrap gap-2 text-xs">
+              <h3 className="text-lg font-semibold mb-2">
+                <a
+                  href="https://sweprep.com/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-blue-600 hover:text-blue-700 hover:underline transition-colors duration-300"
+                >
+                  SWEPrep: AI Mock Interviews for Software Engineers
+                </a>
+              </h3>
+              <p className="text-gray-700 text-sm mb-3">
+                A tool for practising technical interviews solo. It runs AI mock interviews for
+                coding, multi-file coding rounds with an AI assistant, interactive system design
+                whiteboards, and readiness scorecards that show what to work on next.
+              </p>
+              <div className="flex flex-wrap gap-2 text-xs mb-4">
                 <span className="px-2 py-1 bg-gray-100 rounded transition-all duration-200 hover:bg-blue-50 hover:text-blue-700">React</span>
-                <span className="px-2 py-1 bg-gray-100 rounded transition-all duration-200 hover:bg-blue-50 hover:text-blue-700">
-                  TypeScript
-                </span>
+                <span className="px-2 py-1 bg-gray-100 rounded transition-all duration-200 hover:bg-blue-50 hover:text-blue-700">TypeScript</span>
                 <span className="px-2 py-1 bg-gray-100 rounded transition-all duration-200 hover:bg-blue-50 hover:text-blue-700">Django</span>
-                <span className="px-2 py-1 bg-gray-100 rounded transition-all duration-200 hover:bg-blue-50 hover:text-blue-700">
-                  Monaco Editor
-                </span>
+                <span className="px-2 py-1 bg-gray-100 rounded transition-all duration-200 hover:bg-blue-50 hover:text-blue-700">React Flow</span>
                 <span className="px-2 py-1 bg-gray-100 rounded transition-all duration-200 hover:bg-blue-50 hover:text-blue-700">Docker</span>
               </div>
-              <p className="mt-3 text-xs text-gray-500">
-                Work in progress — 2–3 commits per week. Click to view details &
-                screenshots.
+              <div className="border-t border-gray-100 pt-4">
+                <h4 className="text-xs font-medium uppercase tracking-wide text-gray-500 mb-2">
+                  Engineering notes
+                </h4>
+                <ul className="space-y-1 text-sm">
+                  <li>
+                    <a
+                      href="https://sweprep.com/blog/i-left-a-hole-in-my-code-sandbox-on-purpose"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-blue-600 hover:text-blue-700 hover:underline transition-colors duration-200"
+                    >
+                      How I left a security hole in a code sandbox on purpose
+                    </a>
+                  </li>
+                  <li>
+                    <a
+                      href="https://sweprep.com/blog/practice-system-design-alone"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-blue-600 hover:text-blue-700 hover:underline transition-colors duration-200"
+                    >
+                      How to practice system design interviews alone
+                    </a>
+                  </li>
+                </ul>
+              </div>
+              <p className="mt-4 text-xs text-gray-500">
+                A side project, built and maintained in my own time. 
+                <a
+                  href="/projects/sweprep"
+                  className="text-blue-600 hover:text-blue-700 underline transition-colors duration-200"
+                >
+                  Project details &amp; screenshots
+                </a>
               </p>
-            </a>
+            </article>
           </div>
         </div>
       </section>
