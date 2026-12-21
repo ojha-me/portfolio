@@ -6,6 +6,6 @@ export default function robots(): MetadataRoute.Robots {
       userAgent: "*",
       allow: "/",
     },
-    sitemap: "https://portfolio-eight-orpin-11.vercel.app/sitemap.xml",
+    sitemap: "https://dineshojha.com/sitemap.xml",
   };
 }

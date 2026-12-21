@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import type { ReactNode } from "react";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://portfolio-eight-orpin-11.vercel.app"),
+  metadataBase: new URL("https://dineshojha.com"),
   title: "LeadTanuki — AI co-founder for solo SaaS founders",
   description:
     "LeadTanuki is an AI co-founder for solo SaaS founders. It finds buyer-intent leads from public conversations, scores them with verbatim evidence, figures out the best growth channels, and plans the day.",

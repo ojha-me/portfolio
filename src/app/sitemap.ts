@@ -1,6 +1,6 @@
 import type { MetadataRoute } from "next";
 
-const baseUrl = "https://portfolio-eight-orpin-11.vercel.app";
+const baseUrl = "https://dineshojha.com";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const lastModified = new Date();
