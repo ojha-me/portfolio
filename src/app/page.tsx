@@ -179,6 +179,18 @@ export default function Home() {
               and its AI reviewer, the sandboxed code execution, and everything in between.
             </p>
             <p>
+              A second major project is{" "}
+              <a
+                href="/projects/leadtanuki"
+                className="text-blue-600 hover:text-blue-700 underline transition-colors duration-200"
+              >
+                LeadTanuki
+              </a>
+              , a project exploring AI-assisted marketing and growth support for solo SaaS
+              founders: finding buyer-intent leads from public conversations, figuring out
+              growth channels, and planning the day.
+            </p>
+            <p>
               When I'm not working, I like going on bike rides, watching animes, reading mangas, and just hanging out with my family.
             </p>
           </div>
@@ -345,6 +357,14 @@ export default function Home() {
               </div>
               <p className="text-gray-700 text-sm mb-3">
                 LeadTanuki is an AI co-founder for solo SaaS founders. It finds buyer-intent leads from public conversations, figures out your best growth channels, and plans your day, so you're not doing marketing and growth alone.
+              </p>
+              <p className="mt-4 text-xs text-gray-500">
+                <a
+                  href="/projects/leadtanuki"
+                  className="text-blue-600 hover:text-blue-700 underline transition-colors duration-200"
+                >
+                  Project details
+                </a>
               </p>
             </article>
           </div>
