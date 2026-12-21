@@ -188,7 +188,8 @@ export default function Home() {
               </a>
               , a project exploring AI-assisted marketing and growth support for solo SaaS
               founders: finding buyer-intent leads from public conversations, figuring out
-              growth channels, and planning the day.
+              growth channels, and planning the day. LeadTanuki was started to help find
+              leads and streamline the development of SWEPrep.
             </p>
             <p>
               When I'm not working, I like going on bike rides, watching animes, reading mangas, and just hanging out with my family.

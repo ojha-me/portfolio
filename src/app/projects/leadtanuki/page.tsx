@@ -35,7 +35,7 @@ export default function LeadTanuki() {
         </div>
 
         <p className="text-gray-700 text-sm mb-8">
-          A project exploring AI-assisted marketing and growth for solo SaaS founders. LeadTanuki is an AI co-founder for solo SaaS founders. It finds buyer-intent leads from public conversations, figures out your best growth channels, and plans your day, so you're not doing marketing and growth alone.
+          A project exploring AI-assisted marketing and growth for solo SaaS founders. LeadTanuki is an AI co-founder for solo SaaS founders. It finds buyer-intent leads from public conversations, figures out your best growth channels, and plans your day, so you're not doing marketing and growth alone. LeadTanuki was started to help find leads and streamline the development of SWEPrep.
         </p>
 
         <div className="space-y-6">
