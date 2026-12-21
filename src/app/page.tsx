@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { useState } from "react";
 import { useScrollReveal } from '../lib/useScrollReveal';
 
@@ -311,6 +312,39 @@ export default function Home() {
                 >
                   Project details &amp; screenshots
                 </a>
+              </p>
+            </article>
+            {/* Featured project: LeadTanuki. All links are plain <a> tags so they are present in the server-rendered HTML. */}
+            <article
+              id="leadtanuki"
+              className="bg-white rounded-lg border border-gray-200 p-6 transition-all duration-300 hover:shadow-xl hover:shadow-gray-200/50 hover:-translate-y-2 hover:border-gray-300"
+            >
+              <div className="flex items-start gap-3 mb-2">
+                <Image
+                  src="https://leadtanuki.com/apple-icon.png"
+                  alt="LeadTanuki logo"
+                  width={40}
+                  height={40}
+                  className="rounded-lg"
+                />
+                <div>
+                  <p className="text-xs font-medium uppercase tracking-wide text-gray-500 mb-2">
+                    Featured project
+                  </p>
+                  <h3 className="text-lg font-semibold">
+                    <a
+                      href="https://leadtanuki.com"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-blue-600 hover:text-blue-700 hover:underline transition-colors duration-300"
+                    >
+                      LeadTanuki: AI co-founder for solo SaaS founders
+                    </a>
+                  </h3>
+                </div>
+              </div>
+              <p className="text-gray-700 text-sm mb-3">
+                LeadTanuki is an AI co-founder for solo SaaS founders. It finds buyer-intent leads from public conversations, figures out your best growth channels, and plans your day, so you're not doing marketing and growth alone.
               </p>
             </article>
           </div>
